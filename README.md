@@ -153,10 +153,3 @@ deploy/                Dockerfile / compose / k8s
 tests/                 unit / integration / load
 docs/                  architecture.md / benchmark.md
 ```
-
-## 面试讲解要点
-
-1. **一个请求走完整链路**：`/v1/chat/completions` → 缓存 → 路由 → 熔断 → 适配器 → 计费 → 响应。
-2. **每个取舍都有理由**：见 `docs/architecture.md` 的 ADR。
-3. **指标来自实测**：`docs/benchmark.md` 用 locust 跑出来的数字。
-4. **可观测三件套**：Trace（request_id 贯穿）、Metrics（Prometheus）、Log（结构化 JSON）。
