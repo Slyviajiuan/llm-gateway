@@ -1,0 +1,7 @@
+# 路由策略：cost | latency | balanced | weighted
+strategy: balanced
+
+# 主模型失败后的降级顺序
+fallback_models:
+  - gpt-4o-mini
+  - Qwen2.5-7B-Instruct
